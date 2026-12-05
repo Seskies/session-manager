@@ -1,0 +1,14 @@
+{
+  "name": "session-manager-marketplace",
+  "description": "Claude Code 会话与工作区管理（Windows 专用）",
+  "owner": {
+    "name": "Seskies"
+  },
+  "plugins": [
+    {
+      "name": "session-manager",
+      "source": "./",
+      "description": "Claude Code 会话与工作区管理（Windows 专用）：列出/删除会话与工作区，支持回收站、资源管理器、多 UUID 删除"
+    }
+  ]
+}

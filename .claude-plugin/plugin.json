@@ -1,0 +1,10 @@
+{
+  "name": "session-manager",
+  "version": "0.1.0",
+  "description": "Claude Code 会话与工作区管理（Windows 专用）：按命令列出/删除会话与工作区，支持回收站、资源管理器、多 UUID 删除。",
+  "author": {
+    "name": "Seskies"
+  },
+  "license": "MIT",
+  "keywords": ["sessions", "projects", "management", "cleanup", "windows"]
+}
