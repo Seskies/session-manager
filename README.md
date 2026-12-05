@@ -9,9 +9,12 @@
 
 ## 安装
 
+在 Claude Code 中依次运行：
 
-
-
+```
+/plugin marketplace add Seskies/session-manager
+/plugin install session-manager@session-manager-marketplace
+```
 
 ## 用法
 
